@@ -12,7 +12,9 @@ Hi, I am a Postdoctoral Associate at [MIT](https://www.mit.edu/)'s [Laboratory f
 <!-- I was mentored by [Prof. Zhiguang Cao](https://zhiguangcaosg.github.io/).  -->
 <!-- I received my B.E. from South China University of Technology (SCUT) in 2019, advised by [Prof. Yuejiao Gong](https://scholar.google.com/citations?user=Mi0Zu3IAAAAJ&hl=en). -->
 
-I work at the intersection of **AI** and **Optimization**, developing next-generation AI-driven decision intelligence to optimize the growing complexity of today’s challenging problems. I have published 40+ papers in top-tier conferences and journals (multiple oral and spotlight presentations), serve as an **Area Chair (AC) for NeurIPS, ICLR, and ICML**, and have received Top AC and multiple Best Reviewer awards. I also collaborate closely with industry partners including [NVIDIA](https://www.nvidia.com/en-us/), [Amazon](https://www.amazon.com/), [Microsoft Research](https://www.microsoft.com/en-us/research/), [Symbotic](https://www.symbotic.com/), [Routific](https://www.routific.com/) and [Grab (SG)](https://www.grab.com/sg/). 
+ Optimization powers modern decision-making systems. My reserach lies at the intersection of **AI** and **Optimization**, developing next-generation autonomous systems and foundation models for principled, scalable, and trustworthy optimization. Methodologically, I advance modern AI (e.g., ML, RL, AI agents, RSI) for optimization and decision-making challenges such as combinatorial complexity, hard constraints, generalization, and interpretability, and fuse it with established algorithms to unite AI's intelligence with their original reliability. Together, my work drives decision intelligence toward high-impact innovations in both *AI for Optimization* (e.g., resilient logistics, sustainable cities, and AI for science) and *Optimization for AI* (e.g., physical AI robotics coordination and data center resource scheduling). 
+
+I have published 40+ papers in top-tier conferences and journals (multiple oral and spotlight presentations), serve as an **Area Chair (AC) for NeurIPS, ICLR, and ICML**, and have received Top AC and multiple Best Reviewer awards. I also collaborate with industry partners including [NVIDIA](https://www.nvidia.com/en-us/), [Amazon](https://www.amazon.com/), [Microsoft Research](https://www.microsoft.com/en-us/research/), [Symbotic](https://www.symbotic.com/), [Routific](https://www.routific.com/) and [Grab (SG)](https://www.grab.com/sg/). 
 
 
 <!-- Welcome to see my [publications](https://yining043.github.io/publications/), [fundings](https://yining043.github.io/fundings/), [services](https://yining043.github.io/service/), [experience](https://yining043.github.io/experience/), and [honors & awards](https://yining043.github.io/honors/). Drop me an email if you’d like to **collaborate or discuss** with me! You may approach me at:
@@ -22,15 +24,17 @@ I work at the intersection of **AI** and **Optimization**, developing next-gener
 💡 Research Interests
 -----
 
-My research focuses on **AI for Optimization and Decision Intelligence**, which asks: *how can AI learn to optimize complex decision-making systems at scale towards decision intelligence?* 
+<!-- My research focuses on **AI for Optimization and Decision Intelligence**, which asks: *how can AI learn to optimize complex decision-making systems at scale towards decision intelligence?*  -->
 
 **Research Directions** 🔥
-- **<font color='2d57d1'>Neural Combinatorial Optimization (NCO)</font>** - developing *novel AI methodological frameworks and paradigms* for hard optimization problems towards foundation models;
-- **<font color='2d57d1'>Learning-Guided Optimization (LGO)</font>** - leveraging AI to accelerate and boost classical state-of-the-art decision algorithms (e.g., Operations Research solvers) for killer applications, uniting their original reliability with AI’s decision intelligence;
-- **<font color='2d57d1'> Trustworthy AI Agents for Accelerating Research</font>** - building *trustworthy*, *self-evolving* AI agents to automate and accelerate research, driving scientific discovery at scale.
+- **<font color='2d57d1'>Neural Combinatorial Optimization (NCO)</font>** - establishing principled ML methodologies towards foundation models for optimization, addressing core bottlenecks in representation learning, efficient training and inference, combinatorial action spaces, hard constraints, reliable generalization, complex real-world conditions and interpretability;
+
+- **<font color='2d57d1'>Learning-Guided Optimization (LGO)</font>** - leveraging the above AI models to boost practical SoTA decision and planning algorithms, such as Operations Research (OR), for today's complexities, uniting their original reliability with AI’s decision intelligence;
+- **<font color='2d57d1'> Trustworthy Self-Evolving AI Agents</font>** - building *human-preference aligned*, *self-evolving* AI agents to automate decision-making workflows and accelerate research beyond what humans can achieve alone, driving scientific discovery and innovation at scale.
+- **<font color='2d57d1'> Killer Applications in "AI for CO" and "CO for AI"</font>** - driving our methods with real-world impact from both directions: *AI for CO* for societal applications such as resilient logistics networks and sustainable cities, and *CO for AI* for optimziing (physical) AI/ML systems.
 <!-- - **<font color='2d57d1'>Survey, Benchmark & Open-source Library</font>** - [IET Review](https://ietresearch.onlinelibrary.wiley.com/doi/10.1049/cim2.12072) (survey of NCO through 2023), [MetaBox-v2](https://github.com/MetaEvo/MetaBox) (benchmark of learning-guided MetaBBO), [RL4CO](https://github.com/ai4co/rl4co) (library of RL for COP) -->
 
-**Research Keywords (current and future work)** 🔥
+**Research Keywords** 🔥
 - **AI**: Reinforcement Learning, Representation Learning, LLM Agents, Self-Evolving Agents, Recursive Self-Improvement (RSI), Trustworthy and Interpretable AI;
 - **Optimization**: NCO, LGO, Mixed-Integer Linear Programming (MILP), Constrained & Stochastic Optimization, GPU-Accelerated Optimization, Agent-based Simulation;
 - **Application**: Physical AI Systems (e.g., *manufacturing, warehouses, robotics*), Efficient AI Systems (e.g., *data centers*), Resilient Logistics Networks (e.g., *ports, airports, supply chains*), Sustainable Cities (e.g., *cooling, congestion pricing, transit planning*).
