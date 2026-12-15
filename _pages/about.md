@@ -29,7 +29,7 @@ Welcome to see my [publications](https://yining043.github.io/publications/), [fu
 **Research Directions** 🔥
 - **<font color='2d57d1'>Neural Combinatorial Optimization (NCO)</font>** - establishing principled ML methodologies towards foundation models for optimization, addressing core bottlenecks in representation learning, efficient training and inference, combinatorial action spaces, hard constraints, reliable generalization, complex real-world conditions and interpretability;
 
-- **<font color='2d57d1'>Learning-Guided Optimization (LGO)</font>** - identifying and injecting ML-driven guidance into established decision and planning algorithms, such as Operations Research (OR), to break key bottlenecks while preserving their reliability across dozens of complex scenarios;
+- **<font color='2d57d1'>Learning-Guided Optimization (LGO)</font>** - injecting ML guidance into SoTA decision and planning algorithms, such as Operations Research (OR) algorithms, to break key decision bottlenecks while preserving structured domain knowledge and reliability, towards the future paradigms of co-evolving rule-based and learned decision intelligence;
 - **<font color='2d57d1'> Trustworthy Self-Evolving AI Agents</font>** - building LLM agents that can self-evolve, coordinate, and align with human preferences, to democratize decision-making workflows and accelerate research beyond what humans can achieve alone, driving scientific discovery in optimization and decision science at scale.
 - **<font color='2d57d1'> Killer Applications in "AI for CO" and "CO for AI"</font>** - driving our methods with real-world impact from both directions: *AI for CO* for societal applications such as resilient logistics networks and sustainable cities, and *CO for AI* for optimziing (physical) AI/ML systems.
 <!-- - **<font color='2d57d1'>Survey, Benchmark & Open-source Library</font>** - [IET Review](https://ietresearch.onlinelibrary.wiley.com/doi/10.1049/cim2.12072) (survey of NCO through 2023), [MetaBox-v2](https://github.com/MetaEvo/MetaBox) (benchmark of learning-guided MetaBBO), [RL4CO](https://github.com/ai4co/rl4co) (library of RL for COP) -->
@@ -37,7 +37,7 @@ Welcome to see my [publications](https://yining043.github.io/publications/), [fu
 **Research Keywords** 🔥
 - **AI**: Reinforcement Learning, Representation Learning, LLM Agents, Self-Evolving Agents, Recursive Self-Improvement (RSI), Trustworthy and Interpretable AI;
 - **Optimization**: NCO, LGO, Mixed-Integer Linear Programming (MILP), Constrained & Stochastic Optimization, GPU-Accelerated Optimization, Agent-based Simulation;
-- **Application**: Physical AI Systems (e.g., *manufacturing, warehouses, robotics*), Efficient AI Systems (e.g., *data centers*), Resilient Logistics Networks (e.g., *ports, airports, supply chains*), Sustainable Cities (e.g., *cooling, congestion pricing, transit planning*).
+- **Application**: Physical AI Systems (e.g., *manufacturing, warehouses, robotics*), Efficient AI Systems (e.g., *LLM RFT*, *data centers*), Resilient Logistics Networks (e.g., *ports, airports, supply chains*), Sustainable Cities (e.g., *cooling, congestion pricing, transit planning*).
 
 📄 Selected Publications
 -----
