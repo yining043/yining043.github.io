@@ -151,13 +151,13 @@ a.sp-badge:hover { text-decoration: underline !important; }
 
 <div class="hide-scrollbar" style="height: 800px; overflow-y: auto; padding: 0px; border: 1px solid #ffffff; border-radius: 8px; background-color: #ffffff;" markdown="1">
 
-* [12/2026] Two papers are accepted by ICLR 2027: L-IR (LGO speeds up MILP Feasibility Relaxation by 2-6x) and hierarchical anisometric positional encoding for NCO solvers.
+* [12/2026] Two papers are accepted by ICLR 2027: L-IR (LGO speeds up MILP Feasibility Relaxation by 2-6x) and HA (hierarchical anisometric positional encoding for NCO solvers).
 * [11/2026] Two papers are accepted by KDD 2027: ACRL (curriculum RL for coverage path planning) and MT-L2S (towards foundation search models for routing problems).
 * [11/2026] I gave a talk titled "*Can AI Make Combinatorial Optimization Smarter and 10x Faster?*" at INFORMS annual meeting 2026.
 * [10/2026] I will serve as an Area Chair for ICML 2027.
 * [10/2026] 🎉 I am recognized as a **Top Area Chair** for NeurIPS 2026!
 * [10/2026] I will organize the Workshop on Trustworthy AI for CO at ACM TRUST 2027.
-* [09/2026] Two papers are accepted by NeurIPS 2026: [EPB](https://arxiv.org/abs/2606.19741) (AI agents for NCO interpretability) and MixRoute (NCO generalization).
+* [09/2026] Two papers are accepted by NeurIPS 2026: [EPB](https://arxiv.org/abs/2606.19741) (AI agents for NCO interpretability) and [MixRoute](https://arxiv.org/abs/2611.11977) (NCO generalization).
 * [09/2026] 🎉 I am awarded the [OpenAI ChatGPT for Academic Researchers](https://openai.com/index/chatgpt-for-academic-researchers/) grant.
 * [08/2026] 🎉 I am awarded the [Lambda Research](https://lambda.ai/research) grant.
 * [08/2026] I will serve as an Area Chair for ICLR 2027.
